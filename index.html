@@ -1,159 +1,126 @@
-index.html
-# Layers of İzmir — GitHub Pages Ready App
-
-Eğer doküman boş görünüyorsa aşağı kaydır. Kod bloğu aşağıda tam şekilde yer alıyor.
-
-Aşağıdaki kodu direkt `index.html` dosyası olarak kaydedip GitHub repository’nin içine atabilirsin. Daha sonra GitHub Pages açınca uygulama çalışacaktır.
-
-```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Layers of İzmir</title>
 
 <style>
 *{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Arial, Helvetica, sans-serif;
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
 }
 
 body{
-    background:#f8f5f0;
-    color:#0d2b3a;
-    min-height:100vh;
-    padding:40px 20px;
+background:#f7f3ee;
+color:#0d2b3a;
+padding:40px 20px;
 }
 
 .container{
-    max-width:900px;
-    margin:auto;
+max-width:900px;
+margin:auto;
 }
 
 header{
-    text-align:center;
-    margin-bottom:50px;
+text-align:center;
+margin-bottom:40px;
 }
 
 header h1{
-    font-size:3rem;
-    margin-bottom:10px;
+font-size:3rem;
+margin-bottom:10px;
 }
 
 header p{
-    color:#5a7280;
-    font-size:1.1rem;
+color:#5b6f7c;
+font-size:1.1rem;
 }
 
 .card{
-    background:white;
-    border-radius:20px;
-    padding:25px;
-    margin-bottom:25px;
-    box-shadow:0 10px 25px rgba(0,0,0,0.08);
-    transition:0.3s;
-}
-
-.card:hover{
-    transform:translateY(-3px);
+background:white;
+padding:25px;
+border-radius:20px;
+margin-bottom:25px;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
 }
 
 .question{
-    margin-bottom:25px;
+margin-bottom:20px;
 }
 
 .question h3{
-    margin-bottom:15px;
-    font-size:1.1rem;
+margin-bottom:10px;
+font-size:1rem;
 }
 
 select{
-    width:100%;
-    padding:14px;
-    border-radius:12px;
-    border:1px solid #c8d2d8;
-    background:#fdfdfd;
-    font-size:1rem;
+width:100%;
+padding:14px;
+border-radius:12px;
+border:1px solid #d6d6d6;
+font-size:1rem;
 }
 
 button{
-    width:100%;
-    padding:18px;
-    border:none;
-    border-radius:16px;
-    background:#0d2b3a;
-    color:white;
-    font-size:1rem;
-    cursor:pointer;
-    transition:0.3s;
-    margin-top:10px;
+width:100%;
+padding:18px;
+border:none;
+border-radius:16px;
+background:#0d2b3a;
+color:white;
+font-size:1rem;
+cursor:pointer;
+transition:0.3s;
 }
 
 button:hover{
-    background:#16455d;
+background:#16455d;
 }
 
 .result{
-    display:none;
-    margin-top:40px;
-    background:#0d2b3a;
-    color:white;
-    padding:35px;
-    border-radius:25px;
-    animation:fadeIn 0.5s ease;
+display:none;
+background:#0d2b3a;
+color:white;
+padding:35px;
+border-radius:20px;
+margin-top:30px;
+animation:fadeIn 0.4s ease;
 }
 
 .result h2{
-    margin-bottom:15px;
-    font-size:2rem;
+margin-bottom:15px;
+font-size:2rem;
 }
 
 .result p{
-    line-height:1.7;
-    margin-bottom:15px;
-}
-
-.result ul{
-    margin-left:20px;
-    margin-bottom:20px;
+line-height:1.7;
+margin-bottom:15px;
 }
 
 .tag{
-    display:inline-block;
-    padding:8px 14px;
-    border-radius:50px;
-    background:#f4b860;
-    color:#0d2b3a;
-    margin-right:8px;
-    margin-top:8px;
-    font-weight:bold;
+display:inline-block;
+background:#f4b860;
+color:#0d2b3a;
+padding:8px 14px;
+border-radius:50px;
+margin-right:8px;
+margin-top:8px;
+font-weight:bold;
 }
 
 @keyframes fadeIn{
-    from{
-        opacity:0;
-        transform:translateY(20px);
-    }
-    to{
-        opacity:1;
-        transform:translateY(0);
-    }
+from{
+opacity:0;
+transform:translateY(20px);
 }
 
-footer{
-    text-align:center;
-    margin-top:50px;
-    color:#6a7f8a;
-    font-size:0.9rem;
+to{
+opacity:1;
+transform:translateY(0);
 }
-
-@media(max-width:768px){
-    header h1{
-        font-size:2.2rem;
-    }
 }
 </style>
 </head>
@@ -162,8 +129,8 @@ footer{
 <div class="container">
 
 <header>
-    <h1>Layers of İzmir</h1>
-    <p>Find the version of İzmir that fits you.</p>
+<h1>Layers of İzmir</h1>
+<p>Find the version of İzmir that fits you.</p>
 </header>
 
 <div class="card">
@@ -268,18 +235,13 @@ footer{
 
 <button onclick="generateRecommendation()">Discover My İzmir</button>
 
-</div>
-
 <div class="result" id="resultCard">
 <h2 id="resultTitle"></h2>
 <p id="resultDescription"></p>
 <div id="resultTags"></div>
 </div>
 
-<footer>
-Layers of İzmir — Recommendation System Project
-</footer>
-
+</div>
 </div>
 
 <script>
@@ -296,164 +258,143 @@ const transport = document.getElementById('transport').value;
 const daytime = document.getElementById('daytime').value;
 const style = document.getElementById('style').value;
 
-let title = "";
-let description = "";
+let title = '';
+let description = '';
 let tags = [];
 
 if(
-    goal === "Relaxation" &&
-    atmosphere === "Coastal" &&
-    energy === "Very Tired" &&
-    interest === "Views & Scenery" &&
-    transport === "Ferry + Walking" &&
-    daytime === "Sunset"
+goal === 'Relaxation' &&
+atmosphere === 'Coastal' &&
+energy === 'Very Tired' &&
+interest === 'Views & Scenery' &&
+transport === 'Ferry + Walking' &&
+daytime === 'Sunset'
 ){
-    title = "🌅 Slow Coastal İzmir";
-    description = "A calm seaside experience focused on ferry rides, sunset views, and İzmir’s slow coastal rhythm.";
-    tags = ["Bostanlı", "Karşıyaka", "Sunset Walk", "Seaside Coffee"];
+title = '🌅 Slow Coastal İzmir';
+description = 'A calm seaside experience focused on ferry rides and sunset views.';
+tags = ['Bostanlı','Karşıyaka','Sunset Walk','Seaside Coffee'];
 }
 
 else if(
-    goal === "Cultural Discovery" &&
-    atmosphere === "Nostalgic" &&
-    interest === "Local Culture" &&
-    style === "Authentic Local Experience"
+goal === 'Cultural Discovery' &&
+atmosphere === 'Nostalgic' &&
+interest === 'Local Culture' &&
+style === 'Authentic Local Experience'
 ){
-    title = "🏛 Hidden Historical İzmir";
-    description = "Explore the historical layers of İzmir through hidden streets, local culture, and authentic urban experiences.";
-    tags = ["Kemeraltı", "Konak", "Historical Passages", "Local Shops"];
+title = '🏛 Hidden Historical İzmir';
+description = 'Explore İzmir’s historical layers through hidden streets and local culture.';
+tags = ['Kemeraltı','Konak','Historical Streets'];
 }
 
 else if(
-    goal === "Nightlife" &&
-    atmosphere === "Energetic" &&
-    energy === "Energetic" &&
-    social === "Friends" &&
-    daytime === "Night"
+goal === 'Nightlife' &&
+atmosphere === 'Energetic' &&
+energy === 'Energetic' &&
+social === 'Friends' &&
+daytime === 'Night'
 ){
-    title = "🌃 Social Night İzmir";
-    description = "A high-energy social route filled with nightlife, music, and late-night city energy.";
-    tags = ["Alsancak", "Kordon", "Bars", "Live Music"];
+title = '🌃 Social Night İzmir';
+description = 'A high-energy social nightlife route.';
+tags = ['Alsancak','Kordon','Bars','Live Music'];
 }
 
 else if(
-    goal === "Food Exploration" &&
-    interest === "Food" &&
-    budget !== "Very Low"
+goal === 'Food Exploration' &&
+interest === 'Food' &&
+budget !== 'Very Low'
 ){
-    title = "🍴 Food Explorer Route";
-    description = "A food-focused journey through İzmir’s street food, bakeries, cafés, and local tastes.";
-    tags = ["Boyoz", "Kumru", "Dessert Cafés", "Street Food"];
+title = '🍴 Food Explorer Route';
+description = 'A food-focused route through İzmir’s local tastes.';
+tags = ['Boyoz','Kumru','Desserts'];
 }
 
 else if(
-    goal === "Artistic Inspiration" &&
-    atmosphere === "Hidden / Underground" &&
-    interest === "Architecture"
+goal === 'Artistic Inspiration' &&
+atmosphere === 'Hidden / Underground' &&
+interest === 'Architecture'
 ){
-    title = "🎨 Artistic İzmir Experience";
-    description = "A visually inspiring route through hidden streets, architecture, and creative spaces.";
-    tags = ["Architecture", "Photography", "Hidden Cafés", "Art Streets"];
+title = '🎨 Artistic İzmir Experience';
+description = 'A visually inspiring artistic exploration route.';
+tags = ['Architecture','Photography','Hidden Cafés'];
 }
 
 else if(
-    atmosphere === "Quiet" &&
-    energy === "Very Tired" &&
-    social === "Alone" &&
-    style === "Calm & Minimal"
+atmosphere === 'Quiet' &&
+energy === 'Very Tired' &&
+social === 'Alone' &&
+style === 'Calm & Minimal'
 ){
-    title = "☕ Quiet Local İzmir";
-    description = "A peaceful and minimal local experience away from crowds and city noise.";
-    tags = ["Reading", "Quiet Walk", "Minimal Cafés", "Calm Areas"];
+title = '☕ Quiet Local İzmir';
+description = 'A peaceful and slow-paced local experience.';
+tags = ['Reading','Quiet Walk','Minimal Cafés'];
 }
 
 else if(
-    timeAvailable === "Less than 1 hour" &&
-    goal === "Relaxation"
+timeAvailable === 'Less than 1 hour' &&
+goal === 'Relaxation'
 ){
-    title = "⏳ Quick Escape Route";
-    description = "A short but refreshing İzmir experience for limited free time.";
-    tags = ["Quick Coffee", "Short Walk", "Relaxation"];
+title = '⏳ Quick Escape Route';
+description = 'A short but refreshing İzmir experience.';
+tags = ['Quick Coffee','Short Walk'];
 }
 
 else if(
-    interest === "Photography" &&
-    style === "Aesthetic & Instagrammable"
+interest === 'Photography' &&
+style === 'Aesthetic & Instagrammable'
 ){
-    title = "📸 Aesthetic İzmir Route";
-    description = "A visually focused route full of photogenic cafés, streets, and coastal scenery.";
-    tags = ["Sunset Photos", "Street Photography", "Scenic Spots"];
+title = '📸 Aesthetic İzmir Route';
+description = 'A visually focused route with photogenic places.';
+tags = ['Photography','Scenic Spots','Sunset'];
 }
 
 else if(
-    social === "Partner" &&
-    atmosphere === "Coastal" &&
-    daytime === "Sunset"
+social === 'Partner' &&
+atmosphere === 'Coastal' &&
+daytime === 'Sunset'
 ){
-    title = "❤️ Romantic Coastal İzmir";
-    description = "A romantic seaside route designed for couples and sunset lovers.";
-    tags = ["Dinner by the Sea", "Sunset Walk", "Ferry Ride"];
+title = '❤️ Romantic Coastal İzmir';
+description = 'A romantic seaside route for couples.';
+tags = ['Sunset Walk','Dinner','Ferry Ride'];
 }
 
 else if(
-    goal === "Relaxation" &&
-    energy === "Balanced" &&
-    timeAvailable === "Half Day" &&
-    transport === "Walking Only"
+goal === 'Relaxation' &&
+energy === 'Balanced' &&
+timeAvailable === 'Half Day' &&
+transport === 'Walking Only'
 ){
-    title = "🌿 Slow Living İzmir";
-    description = "A slower urban experience focused on enjoying İzmir without rushing.";
-    tags = ["Slow Cafés", "Local Bakeries", "Walking Exploration"];
+title = '🌿 Slow Living İzmir';
+description = 'A slower urban experience focused on enjoying the city calmly.';
+tags = ['Walking','Local Bakeries','Slow Cafés'];
 }
 
 else{
-    title = "✨ Flexible İzmir Discovery";
-    description = "A balanced and flexible city experience tailored to your general preferences.";
-    tags = ["Explore Freely", "Local Streets", "Coastal Stops"];
+title = '✨ Flexible İzmir Discovery';
+description = 'A balanced İzmir experience based on your preferences.';
+tags = ['Explore','Local Streets','Coastal Stops'];
 }
 
 const resultCard = document.getElementById('resultCard');
-const resultTitle = document.getElementById('resultTitle');
-const resultDescription = document.getElementById('resultDescription');
+document.getElementById('resultTitle').innerText = title;
+document.getElementById('resultDescription').innerText = description;
+
 const resultTags = document.getElementById('resultTags');
-
-resultTitle.innerText = title;
-resultDescription.innerText = description;
-
-resultTags.innerHTML = "";
+resultTags.innerHTML = '';
 
 for(let tag of tags){
-    resultTags.innerHTML += `<span class="tag">${tag}</span>`;
+resultTags.innerHTML += `<span class="tag">${tag}</span>`;
 }
 
 resultCard.style.display = 'block';
 
 window.scrollTo({
-    top: document.body.scrollHeight,
-    behavior: 'smooth'
+top: document.body.scrollHeight,
+behavior: 'smooth'
 });
 }
 </script>
 
 </body>
 </html>
-```
-
-## GitHub Pages Açma
-
-1. GitHub’da yeni repository oluştur.
-2. İsmi örnek:
-   `layers-of-izmir`
-3. İçine sadece:
-
-* `index.html`
-  dosyasını yükle.
-
-4. Repository → Settings → Pages
-5. Branch: `main`
-6. Save.
-7. Link oluşacak:
-   `https://username.github.io/layers-of-izmir/`
-
 
 
